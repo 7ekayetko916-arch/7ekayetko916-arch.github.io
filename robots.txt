@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://famous-rugelach-267fa0.netlify.app/sitemap.xml
+Sitemap: https://7ekayetko916-arch.github.io/sitemap.xml
