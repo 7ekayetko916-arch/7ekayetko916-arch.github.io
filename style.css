@@ -60,3 +60,8 @@ footer nav.alltools{display:block;overflow:visible;text-align:center;line-height
 footer nav.alltools strong{display:block;margin-bottom:4px;color:#fff}
 footer nav.alltools a{display:inline;white-space:normal;padding:0;border-radius:0;font-size:13px;color:#d9d6ff;text-decoration:none;margin:0}
 footer nav.alltools a:hover{background:none;text-decoration:underline}
+main>h2+ul{list-style:none;padding:0;margin:12px 0 20px;display:flex;flex-wrap:wrap;gap:8px}
+main>h2+ul li{margin:0}
+main>h2+ul a{display:inline-block;padding:9px 14px;background:#fff;border:1px solid #d9d6ff;border-radius:999px;color:#4338ca;text-decoration:none;font-size:14px;font-weight:600;box-shadow:0 1px 3px rgba(67,56,202,.08)}
+main>h2+ul a:hover{background:#eef;border-color:#a5a0f5}
+.adslot{display:none}
